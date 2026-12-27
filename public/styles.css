@@ -1,4 +1,4 @@
-/* uN-COVERED™ Real Estate — Modern Sensual Minimal */
+/* Modern Sensual Minimal */
 @font-face{font-family:Jost;src:url(fonts/jost-latin-200-normal.woff2) format("woff2");font-weight:200;font-display:swap}
 @font-face{font-family:Jost;src:url(fonts/jost-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
 @font-face{font-family:Jost;src:url(fonts/jost-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -245,3 +245,8 @@ h1,h2,h3{font-weight:200;text-transform:uppercase;letter-spacing:.06em;margin:0}
 .lead-form .thanks h2{outline:none}
 @media (max-width:1180px) and (min-width:961px){.site-header .btn{display:none}}
 @media (max-width:960px){.shock{padding:140px var(--pad) 60px}.why{grid-template-columns:1fr}.why>div{padding:24px 0 30px}.ask{grid-template-columns:1fr;gap:44px;padding:80px var(--pad)}.ask.first{padding-top:130px}.lead-form .two{grid-template-columns:1fr;gap:0}}
+
+/* name mark */
+.logo.name{display:flex;flex-direction:column;gap:5px;line-height:1.15}.logo.name b{font-weight:400;font-size:23px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}.logo.name span{font-size:14px;letter-spacing:.02em}
+@media (max-width:1280px) and (min-width:961px){.site-header .btn{display:none}.site-header nav{gap:26px}}
+@media (max-width:960px){.logo.name b{font-size:18px;letter-spacing:.1em}.logo.name span{font-size:13px}}

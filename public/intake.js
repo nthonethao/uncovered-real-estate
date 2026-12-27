@@ -1,4 +1,4 @@
-// uN-COVERED™ intake flow
+// intake flow
 (function () {
   var form = document.getElementById('intake');
   var panels = [].slice.call(form.querySelectorAll('.step-panel'));
@@ -16,7 +16,7 @@
     want.forEach(function (w) { panels.forEach(function (p) { if (p.dataset.path === w) flow.push(p); }); });
     panels.forEach(function (p) { if (p.dataset.path === 'all') flow.push(p); });
     document.getElementById('pathField').value = path;
-    document.getElementById('subj').value = 'New uN-COVERED ' + path.toUpperCase() + ' intake';
+    document.getElementById('subj').value = 'New website ' + path.toUpperCase() + ' intake';
     prog.innerHTML = flow.map(function () { return '<b></b>'; }).join('');
   }
   function show(p) {

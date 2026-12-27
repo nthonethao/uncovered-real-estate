@@ -1,4 +1,4 @@
-// uN-COVERED™ shared behavior: mobile menu, scroll reveal
+// shared behavior: mobile menu, scroll reveal
 (function () {
   var btn = document.querySelector('.menu-btn');
   var nav = document.querySelector('.mobile-nav');
