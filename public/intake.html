@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Begin Your Experience | uN-COVERED™ Real Estate</title>
+<meta name="description" content="A private, guided intake for buyers and sellers. Two minutes.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="styles.css"></head><body>
+<main id="main" class="intake-page">
+  <aside class="intake-visual" id="visual" style="background-image:url(img/white-foyer.jpg)" aria-hidden="true">
+    <div class="vcopy"><p class="eb" style="margin:0 0 16px;color:#e6e0dd">uN-COVERED™ Private Intake</p><h2 id="vline">Attraction is <span class="accent hot">engineered.</span></h2></div>
+  </aside>
+  <div class="intake-main">
+    <div class="intake-top">
+      <a href="index.html" aria-label="uN-COVERED Real Estate home"><img src="img/logo-dark.png" alt="uN-COVERED™ Real Estate. Revealed."></a>
+      <a class="close-x" href="index.html" aria-label="Exit"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 6l12 12M18 6L6 18"/></svg></a>
+    </div>
+    <div class="prog" id="prog" aria-hidden="true"></div>
+    <p class="eb" id="count" style="margin-top:16px;color:var(--grey)" aria-live="polite"></p>
+
+    <form id="intake" novalidate
+      action="https://formsubmit.co/nataliethonethao@kw.com" method="POST">
+      <!-- LEAD DELIVERY: submissions email to the address above via FormSubmit (free).
+           First submission sends a one-time activation email; click it once.
+           To send to Follow Up Boss instead, replace action with your FUB/Zapier webhook URL. -->
+      <input type="hidden" name="_subject" id="subj" value="New uN-COVERED intake">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="path" id="pathField">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <div class="step-wrap">
+
+        <!-- STEP 0: choose path -->
+        <section class="step-panel" data-step="choose" data-img="img/white-foyer.jpg">
+          <p class="eb" style="color:var(--magenta)">Begin Your Experience</p>
+          <h1 class="q">Where are <span class="accent">you today?</span></h1>
+          <p class="hint">Every experience starts with a private, guided conversation. Two minutes.</p>
+          <label class="choice"><input type="radio" name="path_choice" value="buyer"><span>I'm Buying</span></label>
+          <label class="choice"><input type="radio" name="path_choice" value="seller"><span>I'm Selling</span></label>
+          <label class="choice"><input type="radio" name="path_choice" value="both"><span>Buying &amp; Selling</span></label>
+        </section>
+
+        <!-- SELLER -->
+        <section class="step-panel" data-path="seller" data-img="img/night-dining.jpg">
+          <h2 class="q">Where is <span class="accent">your home?</span></h2>
+          <p class="hint">Your address stays private. It's only used to prepare your valuation.</p>
+          <div class="field"><label for="addr">Property address</label><input id="addr" name="property_address" autocomplete="street-address" required></div>
+          <div class="field"><label for="city">City</label><input id="city" name="property_city" autocomplete="address-level2" placeholder="Frisco, Dallas, Plano…" required></div>
+          <div class="field"><label>Home type</label><div class="chips">
+            <label class="choice"><input type="radio" name="home_type" value="Single family" checked><span>Single Family</span></label>
+            <label class="choice"><input type="radio" name="home_type" value="Estate"><span>Estate</span></label>
+            <label class="choice"><input type="radio" name="home_type" value="Townhome"><span>Townhome</span></label>
+            <label class="choice"><input type="radio" name="home_type" value="Condo"><span>Condo</span></label>
+          </div></div>
+        </section>
+        <section class="step-panel" data-path="seller" data-img="img/exterior-dusk.jpg">
+          <h2 class="q">When are you <span class="accent">ready to move?</span></h2>
+          <p class="hint">There's no wrong answer. Timing shapes the whole strategy.</p>
+          <label class="choice"><input type="radio" name="sell_timing" value="Right away" required><span>Right away</span></label>
+          <label class="choice"><input type="radio" name="sell_timing" value="Within 3 months"><span>Within 3 months</span></label>
+          <label class="choice"><input type="radio" name="sell_timing" value="3-6 months"><span>3 to 6 months</span></label>
+          <label class="choice"><input type="radio" name="sell_timing" value="6+ months"><span>6 months or more</span></label>
+          <label class="choice"><input type="radio" name="sell_timing" value="Just curious"><span>Just curious for now</span></label>
+        </section>
+        <section class="step-panel" data-path="seller" data-img="img/kitchen-white.jpg">
+          <h2 class="q">How does your home <span class="accent">feel today?</span></h2>
+          <p class="hint">Honest answers help me design the right preparation.</p>
+          <label class="choice"><input type="radio" name="home_condition" value="Move-in ready" required><span>Move-in ready</span></label>
+          <label class="choice"><input type="radio" name="home_condition" value="Needs styling"><span>Lovely, needs styling</span></label>
+          <label class="choice"><input type="radio" name="home_condition" value="Needs updates"><span>Ready for a transformation</span></label>
+          <label class="choice"><input type="radio" name="home_condition" value="Was listed, didn't sell"><span>It was listed but didn't sell</span></label>
+        </section>
+        <section class="step-panel" data-path="seller" data-img="img/lounge-night.jpg">
+          <h2 class="q">What matters <span class="accent">most to you?</span></h2>
+          <p class="hint">Choose up to two. I'll design your plan around them.</p>
+          <label class="choice"><input type="checkbox" name="seller_priorities" value="Top-dollar price"><span>Top-dollar price</span></label>
+          <label class="choice"><input type="checkbox" name="seller_priorities" value="Fast, clean sale"><span>A fast, clean sale</span></label>
+          <label class="choice"><input type="checkbox" name="seller_priorities" value="Complete discretion"><span>Complete discretion</span></label>
+          <label class="choice"><input type="checkbox" name="seller_priorities" value="Done-for-me prep"><span>Effortless, done-for-me prep</span></label>
+        </section>
+
+        <!-- BUYER -->
+        <section class="step-panel" data-path="buyer" data-img="img/bedroom-white.jpg">
+          <h2 class="q">How do you <span class="accent">want to live?</span></h2>
+          <p class="hint">Choose the feeling, not the floor plan. Pick any that fit.</p>
+          <div class="tiles">
+            <label class="choice"><input type="checkbox" name="lifestyle" value="Entertain"><span style="background-image:url(img/lounge-night.jpg)"><b>Entertain</b></span></label>
+            <label class="choice"><input type="checkbox" name="lifestyle" value="Retreat"><span style="background-image:url(img/bedroom-white.jpg)"><b>Retreat</b></span></label>
+            <label class="choice"><input type="checkbox" name="lifestyle" value="Indoor-outdoor"><span style="background-image:url(img/exterior-dusk.jpg)"><b>Indoor-Outdoor</b></span></label>
+            <label class="choice"><input type="checkbox" name="lifestyle" value="Lock and leave"><span style="background-image:url(img/kitchen-white.jpg)"><b>Lock &amp; Leave</b></span></label>
+          </div>
+        </section>
+        <section class="step-panel" data-path="buyer" data-img="img/kitchen-white.jpg">
+          <h2 class="q">Your <span class="accent">investment.</span></h2>
+          <p class="hint">A comfortable range. We'll refine it together.</p>
+          <div class="price-row">
+            <div class="field"><label for="pmin">From</label><select id="pmin" name="price_min"><option>$500K</option><option selected>$1M</option><option>$1.5M</option><option>$2M</option><option>$3M</option><option>$5M</option></select></div>
+            <div class="field"><label for="pmax">To</label><select id="pmax" name="price_max"><option>$1M</option><option>$1.5M</option><option selected>$2M</option><option>$3M</option><option>$5M</option><option>$8M+</option></select></div>
+          </div>
+          <label class="choice"><input type="radio" name="financing" value="Pre-approved" required><span>Pre-approved</span></label>
+          <label class="choice"><input type="radio" name="financing" value="Cash"><span>Cash purchase</span></label>
+          <label class="choice"><input type="radio" name="financing" value="Needs lender referral"><span>Not yet, I'd like a referral</span></label>
+        </section>
+        <section class="step-panel" data-path="buyer" data-img="img/exterior-dusk.jpg">
+          <h2 class="q">Where do you <span class="accent">see yourself?</span></h2>
+          <p class="hint">Choose any areas you love.</p>
+          <div class="chips">
+            <label class="choice"><input type="checkbox" name="areas" value="Frisco"><span>Frisco</span></label>
+            <label class="choice"><input type="checkbox" name="areas" value="Preston Hollow"><span>Preston Hollow</span></label>
+            <label class="choice"><input type="checkbox" name="areas" value="Highland Park"><span>Highland Park</span></label>
+            <label class="choice"><input type="checkbox" name="areas" value="University Park"><span>University Park</span></label>
+            <label class="choice"><input type="checkbox" name="areas" value="Plano"><span>Plano</span></label>
+            <label class="choice"><input type="checkbox" name="areas" value="Southlake"><span>Southlake</span></label>
+            <label class="choice"><input type="checkbox" name="areas" value="Prosper"><span>Prosper</span></label>
+            <label class="choice"><input type="checkbox" name="areas" value="Uptown"><span>Uptown</span></label>
+          </div>
+          <div class="field" style="margin-top:30px"><label for="must">Must-haves</label><input id="must" name="must_haves" placeholder="Pool, office, guest suite…"></div>
+        </section>
+        <section class="step-panel" data-path="buyer" data-img="img/bath-marble.jpg">
+          <h2 class="q">When would you <span class="accent">like to move?</span></h2>
+          <p class="hint">So I can pace your curated homes.</p>
+          <label class="choice"><input type="radio" name="buy_timing" value="Now" required><span>As soon as I find the one</span></label>
+          <label class="choice"><input type="radio" name="buy_timing" value="Within 3 months"><span>Within 3 months</span></label>
+          <label class="choice"><input type="radio" name="buy_timing" value="3-6 months"><span>3 to 6 months</span></label>
+          <label class="choice"><input type="radio" name="buy_timing" value="Exploring"><span>Just exploring</span></label>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="step-panel" data-path="all" data-img="img/crystal-detail.jpg">
+          <h2 class="q">How should <span class="accent">I reach you?</span></h2>
+          <p class="hint">Everything comes straight from me, privately.</p>
+          <div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="phone">Mobile</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label>Preferred</label><div class="chips">
+            <label class="choice"><input type="radio" name="contact_pref" value="Text" checked><span>Text</span></label>
+            <label class="choice"><input type="radio" name="contact_pref" value="Call"><span>Call</span></label>
+            <label class="choice"><input type="radio" name="contact_pref" value="Email"><span>Email</span></label>
+          </div></div>
+          <p class="consent">By submitting, you agree that Natalie Thonethao with Keller Williams Realty Dallas Preston Road may contact you by call, text or email about your real estate goals. Message and data rates may apply. Reply STOP to opt out. Consent is not a condition of purchase.</p>
+        </section>
+
+        <!-- DONE -->
+        <section class="step-panel done" data-step="done" data-img="img/night-dining.jpg">
+          <span style="display:block;width:1px;height:56px;background:var(--magenta);margin-bottom:28px"></span>
+          <p class="eb" style="color:var(--grey)">Experience Received</p>
+          <h2 class="q">Thank you. <span class="accent">Your experience begins.</span></h2>
+          <p class="hint" id="doneMsg">I'll personally reach out within 24 hours.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn solid" href="studio.html">Enter The Studio</a><a class="btn line" href="index.html">Home</a></div>
+        </section>
+        <p class="err" id="err" role="alert"></p>
+      </div>
+      <div class="intake-foot" id="foot">
+        <button type="button" class="back" id="back" aria-label="Back"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+        <button type="button" class="btn solid" id="next">Continue</button>
+      </div>
+    </form>
+  </div>
+</main>
+<script src="intake.js"></script>
+</body></html>
