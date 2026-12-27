@@ -14,7 +14,7 @@ document.querySelectorAll('.lead-form').forEach(function (f) {
     err.textContent = bad; if (bad) return;
     b.disabled = true; b.textContent = 'Sending';
     fetch(f.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } })
-      .then(function (r) { if (!r.ok) throw 0; f.innerHTML = '<div class="thanks" role="status"><h2 tabindex="-1">I have it.</h2><p>I will look at your home myself and reach out within 24 hours.</p></div>'; f.querySelector('h2').focus(); })
+      .then(function (r) { if (!r.ok) throw 0; f.innerHTML = '<div class="thanks" role="status"><h2 tabindex="-1">I have it.</h2><p>' + (/VIP|Buyer|build/i.test(f.dataset.source || '') ? 'I read these myself. I will reach out within 24 hours.' : 'I will look at your home myself and reach out within 24 hours.') + '</p></div>'; f.querySelector('h2').focus(); })
       .catch(function () { b.disabled = false; b.textContent = label; err.textContent = 'That did not send. Please text me at 817-846-6827.'; });
   });
 });
